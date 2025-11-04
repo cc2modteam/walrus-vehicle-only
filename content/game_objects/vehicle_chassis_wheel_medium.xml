@@ -106,24 +106,30 @@
 		<mesh file="meshes/vehicles/vehicle_lods/largecar_body_low.mesh" name="lod 1" lod="1" body="0" is_paint_dirt="true">
 			<transform m00="1.00000000e+00" m01="0.00000000e+00" m02="0.00000000e+00" m10="0.00000000e+00" m11="1.00000000e+00" m12="0.00000000e+00" m20="0.00000000e+00" m21="0.00000000e+00" m22="1.00000000e+00" tx="0.00000000e+00" ty="0.00000000e+00" tz="0.00000000e+00"/>
 		</mesh>
+		<mesh file="meshes/vehicles/largehelicopter/largehelicopter_bar.mesh" name="mesh" lod="0" body="0" is_paint_dirt="false">
+			<transform m00="-4.37113883e-08" m01="-5.00000000e-01" m02="-8.66025388e-01" m10="0.00000000e+00" m11="8.66025388e-01" m12="-5.00000000e-01" m20="1.00000000e+00" m21="-2.18556941e-08" m22="-3.78551732e-08" tx="1.06580305e+00" ty="3.72784227e-01" tz="-1.33349216e+00"/>
+		</mesh>
+		<mesh file="meshes/vehicles/largehelicopter/largehelicopter_bar.mesh" name="mesh" lod="0" body="0" is_paint_dirt="false">
+			<transform m00="-4.37113883e-08" m01="-5.00000000e-01" m02="-8.66025388e-01" m10="0.00000000e+00" m11="8.66025388e-01" m12="-5.00000000e-01" m20="1.00000000e+00" m21="-2.18556941e-08" m22="-3.78551732e-08" tx="-1.03093219e+00" ty="3.72784227e-01" tz="-1.33349216e+00"/>
+		</mesh>
 	</meshes>
 	<wheels>
-		<wheel steerable="true" stiffness="2.00000000e+01" damping="2.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_front_left" acceleration="2.00000003e-01">
+		<wheel steerable="true" steering_magnitude="1.00000000e+00" stiffness="2.00000000e+01" damping="2.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_front_left" acceleration="2.00000003e-01">
 			<pos x="-1.25000000e+00" y="-6.00000024e-01" z="1.98000002e+00"/>
 		</wheel>
-		<wheel steerable="true" stiffness="2.00000000e+01" damping="2.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_front_right" acceleration="2.00000003e-01">
+		<wheel steerable="true" steering_magnitude="1.00000000e+00" stiffness="2.00000000e+01" damping="2.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_front_right" acceleration="2.00000003e-01">
 			<pos x="1.25000000e+00" y="-6.00000024e-01" z="1.98000002e+00"/>
 		</wheel>
-		<wheel steerable="false" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_middle_left" acceleration="2.00000003e-01">
+		<wheel steerable="false" steering_magnitude="1.00000000e+00" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_middle_left" acceleration="2.00000003e-01">
 			<pos x="-1.25000000e+00" y="-6.00000024e-01" z="-8.00000012e-01"/>
 		</wheel>
-		<wheel steerable="false" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_middle_right" acceleration="2.00000003e-01">
+		<wheel steerable="false" steering_magnitude="1.00000000e+00" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_middle_right" acceleration="2.00000003e-01">
 			<pos x="1.25000000e+00" y="-6.00000024e-01" z="-8.00000012e-01"/>
 		</wheel>
-		<wheel steerable="false" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_back_left" acceleration="2.00000003e-01">
+		<wheel steerable="false" steering_magnitude="1.00000000e+00" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_back_left" acceleration="2.00000003e-01">
 			<pos x="-1.25000000e+00" y="-6.00000024e-01" z="-2.00000000e+00"/>
 		</wheel>
-		<wheel steerable="false" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_back_right" acceleration="2.00000003e-01">
+		<wheel steerable="false" steering_magnitude="1.00000000e+00" stiffness="1.00000000e+01" damping="1.00000000e+02" suspension_length="6.49999976e-01" relax_rate="5.00000007e-02" grip="1.00000000e+02" radius="5.74999988e-01" name="wheel_back_right" acceleration="2.00000003e-01">
 			<pos x="1.25000000e+00" y="-6.00000024e-01" z="-2.00000000e+00"/>
 		</wheel>
 	</wheels>
@@ -139,6 +145,12 @@
 		</attachment>
 		<attachment name="attachment_back_mid" type="0">
 			<transform m00="-1.00000000e+00" m01="0.00000000e+00" m02="-8.74227766e-08" m10="0.00000000e+00" m11="1.00000000e+00" m12="0.00000000e+00" m20="8.74227766e-08" m21="0.00000000e+00" m22="-1.00000000e+00" tx="2.15261877e-02" ty="4.92818832e-01" tz="-1.75000000e+00"/>
+		</attachment>
+		<attachment name="attachment-msl-r" type="3">
+			<transform m00="1.00000000e+00" m01="0.00000000e+00" m02="0.00000000e+00" m10="0.00000000e+00" m11="8.58347595e-01" m12="-5.13068557e-01" m20="0.00000000e+00" m21="5.13068557e-01" m22="8.58347595e-01" tx="1.19333136e+00" ty="7.66845703e-01" tz="-7.80668020e-01"/>
+		</attachment>
+		<attachment name="attachment-msl-l" type="3">
+			<transform m00="1.00000000e+00" m01="0.00000000e+00" m02="0.00000000e+00" m10="0.00000000e+00" m11="8.58347595e-01" m12="-5.13068557e-01" m20="0.00000000e+00" m21="5.13068557e-01" m22="8.58347595e-01" tx="-1.14155757e+00" ty="7.69324005e-01" tz="-7.80668020e-01"/>
 		</attachment>
 	</attachments>
 	<force_emitters>
